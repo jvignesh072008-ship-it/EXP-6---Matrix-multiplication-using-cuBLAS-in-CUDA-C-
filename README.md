@@ -1,8 +1,10 @@
 # EXP-6---Matrix-multiplication-using-cuBLAS-in-CUDA-C-
 
+```
 Name: VIGNESH J
 Reg.No: 212225230297
 Date: 30-11-2026
+```
 
 # Objective
 To implement matrix multiplication on the GPU using the cuBLAS library in CUDA C, and analyze the performance improvement over CPU-based matrix multiplication by leveraging GPU acceleration.
